@@ -1,0 +1,117 @@
+{
+ "updatedAt": "2026-12-23T19:30:00.000Z",
+ "items": [
+  {
+   "date": "2026-12-23",
+   "source": "GlobeNewswire",
+   "topic": "Optical",
+   "title": "Kopin and Fabric.AI to Showcase New Neural I/o™ Ultra High-Speed Optical Interconnect Technology for Data Centers at CES 2027",
+   "titleZh": "Kopin 与 Fabric.AI 将在 CES 2027 展示面向 AI 数据中心的光互连技术",
+   "url": "https://globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html"
+  },
+  {
+   "date": "2026-12-23",
+   "source": "FX Leaders",
+   "topic": "Chips",
+   "title": "Nvidia (NVDA) Slide 5% on Export Curbs and S&P Credit Downgrade",
+   "titleZh": "受出口限制和标普下调评级影响，英伟达股价下跌约 5%",
+   "url": "https://www.fxleaders.com/news/2026/12/23/nvidia-nvda-slide-5-on-export-curbs-and-sp-credit-downgrade/"
+  },
+  {
+   "date": "2026-12-22",
+   "source": "The Hacker News",
+   "topic": "Models",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "titleZh": "Anthropic 与 OpenAI 发布新模型，网络攻防能力更强",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+  },
+  {
+   "date": "2026-12-22",
+   "source": "TechCrunch",
+   "topic": "Tools",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "titleZh": "Cognition 的编程智能体 Devin 登陆 iPhone 和 iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+  },
+  {
+   "date": "2026-12-21",
+   "source": "Light Reading",
+   "topic": "Optical",
+   "title": "China’s optical firms ride turbulent AI market",
+   "titleZh": "AI 需求带动中国光器件厂商业绩，股价随市场波动",
+   "url": "https://www.lightreading.com/optical-networking/china-s-optical-firms-ride-turbulent-ai-market"
+  },
+  {
+   "date": "2026-12-21",
+   "source": "Light Reading",
+   "topic": "Networks",
+   "title": "2026 in review: AI is redrawing subsea cable map",
+   "titleZh": "2026 回顾：AI 正在改变海底光缆的布局",
+   "url": "https://www.lightreading.com/cable-technology/2026-in-review-ai-is-redrawing-subsea-cable-map"
+  },
+  {
+   "date": "2026-12-21",
+   "source": "DigitalToday",
+   "topic": "Chips",
+   "title": "Huawei to raise 2027 AI chip shipments to over 2 million, stepping up Nvidia chase",
+   "titleZh": "报道称华为计划 2027 年 AI 芯片出货超过 200 万颗",
+   "url": "https://digitaltoday.co.kr/en/view/141653/huawei-to-raise-2027-ai-chip-shipments-to-over-2-million-stepping-up-nvidia-chase"
+  },
+  {
+   "date": "2026-12-21",
+   "source": "Ericsson, PR Newswire",
+   "topic": "Networks",
+   "title": "Ericsson expands Cloud and AI Infrastructure Solutions business with new agreements as datacenter demand grows",
+   "titleZh": "爱立信扩大云与 AI 基础设施业务，与多家云厂商签约",
+   "url": "https://prnewswire.com/news-releases/ericsson-expands-cloud-and-ai-infrastructure-solutions-business-with-new-agreements-as-datacenter-demand-grows-302972774.html"
+  },
+  {
+   "date": "2026-12-21",
+   "source": "TechCrunch",
+   "topic": "Models",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "titleZh": "OpenAI 为尚未发布的模型 GPT-Ada 招募合作伙伴",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+  },
+  {
+   "date": "2026-12-21",
+   "source": "TechCrunch",
+   "topic": "Security",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "titleZh": "微软 CEO 批评 AI 公司制造网络安全危机又从中获利",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+  },
+  {
+   "date": "2026-12-18",
+   "source": "Arab News",
+   "topic": "Saudi Arabia",
+   "title": "Saudi Arabia moving toward full-scale AI deployment as AWS expands cloud investment, executive confirms",
+   "titleZh": "AWS 扩大投资，沙特预计三到五年内进入 AI 规模化应用",
+   "url": "https://www.arabnews.com/business/saudi-arabia-moving-toward-full-scale-ai-deployment-as-aws-expands-cloud-investment-executive-confirms-3013740"
+  },
+  {
+   "date": "2026-12-17",
+   "source": "Arab News",
+   "topic": "Saudi Arabia",
+   "title": "Saudi Arabia’s Humain targets early 2027 opening for AI campus",
+   "titleZh": "沙特 Humain 计划 2027 年初启用首个 AI 园区",
+   "url": "https://www.arabnews.com/business/saudi-arabias-humain-targets-early-2027-opening-for-ai-campus-3016822"
+  },
+  {
+   "date": "2026-12-17",
+   "source": "TechCrunch",
+   "topic": "Models",
+   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+   "titleZh": "Mistral 发布两款开放权重模型，对标中国开源模型",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+  },
+  {
+   "date": "2026-12-15",
+   "source": "Light Reading",
+   "topic": "Networks",
+   "title": "Eurobites: BT extends IP core contract with Nokia as it braces for AI onslaught",
+   "titleZh": "BT 与诺基亚的 IP 核心网合同延长，以应对 AI 流量",
+   "url": "https://www.lightreading.com/network-platforms/eurobites-bt-extends-ip-core-contract-with-nokia-as-it-braces-for-ai-onslaught"
+  }
+ ]
+}
