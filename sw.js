@@ -1,31 +1,31 @@
 // Keeps the whole app on the device. Built by scripts/finish.mjs, which fills in the version and the file list.
 const PREFIX = 'pw-app:'
-const NAME = PREFIX + '44ac95eab49e'
+const NAME = PREFIX + '769158cf490c'
 const NEWS = 'pw-news'
 const FILES = [
  [
-  "assets/classPrivateMethodInitSpec-CfHFJ-Ju.js",
-  "sha256-PVgWDsBFXEp4BbjqlvZIwcYeDbuL0tE02CV5JH9i00M="
+  "assets/classPrivateMethodInitSpec-lLwDmBWA.js",
+  "sha256-/37mjB8TR+Wm6xS2AKKKM4B/Evtig9RTRxaK+krWRp4="
  ],
  [
   "assets/display-Jt18E6HR.woff2",
   "sha256-x/c2vKoLU+0KOkmi8ghd/R+8XIXIRvaDM+b+/sAwPQk="
  ],
  [
-  "assets/index-BgHCSIkC.js",
-  "sha256-9UZMQwCPSWKllMy41y1MNtKmchX0ngCyYA0r3IvDsrI="
+  "assets/index-DAXNH3Ff.js",
+  "sha256-tweFh+MjqpIooH5zOLMzMji8VCvpor1o3WGfrCROVsk="
  ],
  [
   "assets/index-f3BfCMrR.css",
   "sha256-JnygH/ivFuJBsJQWjYezk4fGHC9t3ru1L2wGF0uujf0="
  ],
  [
-  "assets/pdf.min-De9G8jel.js",
-  "sha256-yUTGm9ZHnGboclpqv5HYN/V0YzXMVbbfH3nXSz79N6w="
+  "assets/pdf.min-BtpewbHq.js",
+  "sha256-Xe4kq7LWkmgWoPOqXkpGt2t96afcMRJhtKrT1myQXhs="
  ],
  [
-  "assets/pdf.worker.min-DUXCPunp.js",
-  "sha256-2cn6KQufwHuzjWeSuG8nenuCvQ+5o45orTADA0/S0A4="
+  "assets/pdf.worker.min-CQ3OtYIV.js",
+  "sha256-pvXbwXa+snK7DzoQhxrfpiRHTtPyZLn7Q8Fby/T8RP8="
  ],
  [
   "icons/apple-touch-icon.png",
@@ -45,7 +45,7 @@ const FILES = [
  ],
  [
   "index.html",
-  "sha256-yQQbA3EvVlnF8fUMhc3qdxz8DZr1hSZefQmgiLRHFv0="
+  "sha256-EPPIgNiT+Ea57O3oRAjEpmsc2+0aCiM0V4H8zteHANE="
  ],
  [
   "manifest.webmanifest",
