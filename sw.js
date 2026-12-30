@@ -76,6 +76,7 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(request.url)
   if (request.method !== 'GET' || !url.href.startsWith(self.registration.scope)) return
   url.search = ''; url.hash = ''
+  if (url.href.startsWith(at('next/'))) return
   if (url.href === at('news.json')) return e.respondWith(news(request))
   const key = request.mode === 'navigate' ? at('index.html') : url.href
   e.respondWith(caches.open(NAME).then((c) => c.match(key)).then((hit) => hit || fetch(request)))
