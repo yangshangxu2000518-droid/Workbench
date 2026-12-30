@@ -1,35 +1,35 @@
 // Keeps the whole app on the device. Built by scripts/finish.mjs, which fills in the version and the file list.
 const PREFIX = 'pw-app:'
-const NAME = PREFIX + '9a7e381226e0'
+const NAME = PREFIX + '100679370cf4'
 const NEWS = 'pw-news'
 const FILES = [
  [
-  "assets/classPrivateMethodInitSpec-BpdSa_NS.js",
-  "sha256-JXxAuuJLWkms9sm3VNfxeIuz7CpN5hgNdu6LlJPgH6c="
+  "assets/classPrivateMethodInitSpec-B72JYIM-.js",
+  "sha256-pK5Vollm4mcggqYwaHcFRCv51e7U7Y0kg8gtw25Ac2o="
  ],
  [
   "assets/display-Jt18E6HR.woff2",
   "sha256-x/c2vKoLU+0KOkmi8ghd/R+8XIXIRvaDM+b+/sAwPQk="
  ],
  [
-  "assets/index-DgazlCem.css",
-  "sha256-OqZ/64KGMmde3rmER/t8qR6EYwPuCIBbH9LatwSiQ0o="
+  "assets/index-CRlVg-UW.css",
+  "sha256-k6ux8NNYzPWF15/L1yVj/qMm9q3zkiikXP/I0kUwgoY="
  ],
  [
-  "assets/index-qfkYCInR.js",
-  "sha256-8P1B/QRVuSzBoTO1iLluEPqV59oKne2VdIa+8jFOw5U="
+  "assets/index-Dcg_x8bv.js",
+  "sha256-X8q0uOPJaezT0wQDU3FF9GJS4cT2tHD8x9FTRH81MZY="
  ],
  [
-  "assets/office-BRcZjxbe.js",
-  "sha256-/d2UuTqJXrxSzigbb/nAZarIp2kOxZ+YWAJHwSy4ULM="
+  "assets/office-C_ysccAZ.js",
+  "sha256-5Naj3zTnFNWewCXyDwbG121bZku+Po7BNLXBST4wCpI="
  ],
  [
-  "assets/pdf.min-B0D8jeb7.js",
-  "sha256-u+GuZ0dqaiZa8NDfQV6tmfgSraxj0YYh3Q3aI52uxNs="
+  "assets/pdf.min-hg38sI50.js",
+  "sha256-OPACXPkPJsJU55oqyDwXRCWAcAVobZB7r0vYTCXPUIM="
  ],
  [
-  "assets/pdf.worker.min-C9_8MyRy.js",
-  "sha256-JQW8uzsmaWygg4lIgY7HLF5jM0LG46Lb64yGq3KdiVk="
+  "assets/pdf.worker.min-Bt_Gv7_A.js",
+  "sha256-TifIo92znmkXC/NJepVwfDu49Ex9Wdl2qM3y02zL6LU="
  ],
  [
   "icons/apple-touch-icon.png",
@@ -49,11 +49,11 @@ const FILES = [
  ],
  [
   "index.html",
-  "sha256-uvUkDLh47WMxCKjXDKyFnmBQZYQC+2zBZEKU00YYd8Y="
+  "sha256-QfL+RbC+naFT7LIyfanA+wbkAsokpprbv74bwH8M8rE="
  ],
  [
   "manifest.webmanifest",
-  "sha256-xzR64ZTZaEvkJyZTU90ZB55MsfxomG0305oMR+CHNpY="
+  "sha256-D64xGHjzsupuNAAcXoPlSpYqKGwIez3nahbe8NM4jG8="
  ]
 ] // [path, sha256 checksum]
 const at = (path) => new URL(path, self.registration.scope).href
