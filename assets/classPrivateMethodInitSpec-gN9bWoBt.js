@@ -1,0 +1,1 @@
+import{c as e}from"./index-BAjS2xa3.js";function t(t,n){e(t,n),n.add(t)}export{t};

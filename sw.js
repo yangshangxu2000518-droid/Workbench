@@ -1,31 +1,35 @@
 // Keeps the whole app on the device. Built by scripts/finish.mjs, which fills in the version and the file list.
 const PREFIX = 'pw-app:'
-const NAME = PREFIX + '769158cf490c'
+const NAME = PREFIX + '7d478ca88799'
 const NEWS = 'pw-news'
 const FILES = [
  [
-  "assets/classPrivateMethodInitSpec-lLwDmBWA.js",
-  "sha256-/37mjB8TR+Wm6xS2AKKKM4B/Evtig9RTRxaK+krWRp4="
+  "assets/classPrivateMethodInitSpec-gN9bWoBt.js",
+  "sha256-cSZZzkfCH3aO+LiEtSP5rcnA8bUUZzr0y9aonm8MfAg="
  ],
  [
   "assets/display-Jt18E6HR.woff2",
   "sha256-x/c2vKoLU+0KOkmi8ghd/R+8XIXIRvaDM+b+/sAwPQk="
  ],
  [
-  "assets/index-DAXNH3Ff.js",
-  "sha256-tweFh+MjqpIooH5zOLMzMji8VCvpor1o3WGfrCROVsk="
+  "assets/index-BAjS2xa3.js",
+  "sha256-f9gdfQQuCBEiXIAnChxOFZZ2M2zHOYWRclKaK8mWMhM="
  ],
  [
-  "assets/index-f3BfCMrR.css",
-  "sha256-JnygH/ivFuJBsJQWjYezk4fGHC9t3ru1L2wGF0uujf0="
+  "assets/index-DgazlCem.css",
+  "sha256-OqZ/64KGMmde3rmER/t8qR6EYwPuCIBbH9LatwSiQ0o="
  ],
  [
-  "assets/pdf.min-BtpewbHq.js",
-  "sha256-Xe4kq7LWkmgWoPOqXkpGt2t96afcMRJhtKrT1myQXhs="
+  "assets/office-DotvksPy.js",
+  "sha256-Pyn7fxbqHX+7lrpNmAI50Qki8AGOGJudLVyIWhmBM78="
  ],
  [
-  "assets/pdf.worker.min-CQ3OtYIV.js",
-  "sha256-pvXbwXa+snK7DzoQhxrfpiRHTtPyZLn7Q8Fby/T8RP8="
+  "assets/pdf.min-E52uRvct.js",
+  "sha256-gqqCzgPB+PjDEp4MHM8Ocyjex8P3Wi42uar+Bkd8oEk="
+ ],
+ [
+  "assets/pdf.worker.min-CF4XU_DT.js",
+  "sha256-mhlx/aptENhHH3H+d7o7e6a8Esxm3lQySmfu+P0wsnI="
  ],
  [
   "icons/apple-touch-icon.png",
@@ -45,7 +49,7 @@ const FILES = [
  ],
  [
   "index.html",
-  "sha256-EPPIgNiT+Ea57O3oRAjEpmsc2+0aCiM0V4H8zteHANE="
+  "sha256-dqfjUZnS81IET7+x7hg6iHXkU/rLFHVRlqJMDMxinRk="
  ],
  [
   "manifest.webmanifest",
@@ -76,7 +80,6 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(request.url)
   if (request.method !== 'GET' || !url.href.startsWith(self.registration.scope)) return
   url.search = ''; url.hash = ''
-  if (url.href.startsWith(at('next/'))) return
   if (url.href === at('news.json')) return e.respondWith(news(request))
   const key = request.mode === 'navigate' ? at('index.html') : url.href
   e.respondWith(caches.open(NAME).then((c) => c.match(key)).then((hit) => hit || fetch(request)))
