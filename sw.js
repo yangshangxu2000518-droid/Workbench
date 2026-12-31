@@ -1,6 +1,6 @@
 // Keeps the whole app on the device. Built by scripts/finish.mjs, which fills in the version and the file list.
 const PREFIX = 'pw-app:'
-const NAME = PREFIX + 'c2bcfd16cea5'
+const NAME = PREFIX + 'a41fcdff0b6d'
 const NEWS = 'pw-news'
 const FILES = [
  [
@@ -12,20 +12,20 @@ const FILES = [
   "sha256-VMe2wsuEeksBBJUcmgJ5KRWWd+pyvIPYOgqWYUH+sU0="
  ],
  [
-  "assets/classPrivateMethodInitSpec-RYFn-iMV.js",
-  "sha256-O5GqpqU3ZV1v7Ted02aLLJ4v28kgM070/Z3t0/A5F9o="
+  "assets/classPrivateMethodInitSpec-_nTGwpJH.js",
+  "sha256-HDYnpYfbILu4IlTsd/aE8FtYHlUzkVtAqFqTjSBsrf4="
  ],
  [
   "assets/display-Jt18E6HR.woff2",
   "sha256-x/c2vKoLU+0KOkmi8ghd/R+8XIXIRvaDM+b+/sAwPQk="
  ],
  [
-  "assets/dunes-dark-ugjw8kis.webp",
-  "sha256-3hQmjLm3VRZxBAw+eCQgOEA2la6jTiOAz83jAofDYXA="
+  "assets/dunes-dark-ONQ_Bpxe.webp",
+  "sha256-ZNq/p6OO0Op8AwQlSjnZb9J+p1sqdhPFWVDxRjUQnWg="
  ],
  [
-  "assets/dunes-light-q01KYuRi.webp",
-  "sha256-3s2BxRTxS8afzI+rtR4is9cF3pnrAutTqOfkw41Xdvw="
+  "assets/dunes-light-B63J5_fB.webp",
+  "sha256-hR4BE/MOtmxMjyVLBLW9Bv1BppE2b04PXvhrl1lIme8="
  ],
  [
   "assets/globe-dark-C9xdTr3c.webp",
@@ -40,20 +40,20 @@ const FILES = [
   "sha256-12443GXPntCWQ8ASB2UhIMAXC+XelQTRvESTztHnnQA="
  ],
  [
-  "assets/index-DljmnY7y.js",
-  "sha256-jQ7Givaqd4Fs4mFU8bXHn4D7M1rDLUKgM3xs/pRG6HE="
+  "assets/index-vCXeqkgw.js",
+  "sha256-rW0Y1PRoPB9BHi42hc3qJ/KYN3jpwZO161MRqnO3pnw="
  ],
  [
-  "assets/office-hMoRHNBU.js",
-  "sha256-lQvGfcAymzSICM/TxxbpLcHo39a5JliQSB5lMLANaa8="
+  "assets/office-DrbdSbIl.js",
+  "sha256-bKPgQwPe7cuPuPi/iLuzT4ij/Y9dkuOwO93rzR2ejHI="
  ],
  [
-  "assets/pdf.min-BTz8ZIOE.js",
-  "sha256-bK2xSgoQbCqO2P/OZ0rUdFL4kLtYzAXGi2MyZpApFfk="
+  "assets/pdf.min-CZJ2aCDf.js",
+  "sha256-9Ye1fNYtOov/PL/FV1JXJV2vcVlU600B91pAGFsf4o4="
  ],
  [
-  "assets/pdf.worker.min-CCFINpmn.js",
-  "sha256-3eTOLd7Xl0ibfsYXY4O/NYSmin8jrS6kp07gsnuP8T8="
+  "assets/pdf.worker.min-CxPovMLw.js",
+  "sha256-Bihu83zAP1RwzkFRy8gEIMxceH5ECKbQ2uY5rty2rmM="
  ],
  [
   "assets/waves-dark-DaXL62W8.webp",
@@ -89,7 +89,7 @@ const FILES = [
  ],
  [
   "index.html",
-  "sha256-i/UYHuOz0sY5yViGxJbkspkgp65bxW/halJvP9wEcR8="
+  "sha256-UNOv8ioB2ejOrezLXlkCMSR2xO5SGfxJokVnynOws2k="
  ],
  [
   "manifest.webmanifest",

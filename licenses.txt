@@ -5675,7 +5675,7 @@ IN THE SOFTWARE.
 
 ----------------------------------------------------------------------
 
-lie 3.3.0 (MIT)
+lie 3.3.1 (MIT)
 
 #Copyright (c) 2014-2018 Calvin Metcalf, Jordan Harband
 
