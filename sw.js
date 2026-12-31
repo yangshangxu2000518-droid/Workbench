@@ -1,6 +1,6 @@
 // Keeps the whole app on the device. Built by scripts/finish.mjs, which fills in the version and the file list.
 const PREFIX = 'pw-app:'
-const NAME = PREFIX + '62a3151fa340'
+const NAME = PREFIX + 'e08a94b18d7e'
 const NEWS = 'pw-news'
 const FILES = [
  [
@@ -12,8 +12,8 @@ const FILES = [
   "sha256-VMe2wsuEeksBBJUcmgJ5KRWWd+pyvIPYOgqWYUH+sU0="
  ],
  [
-  "assets/classPrivateMethodInitSpec-vhShYzUx.js",
-  "sha256-PVIRByEArkInSqNlw3H+jagkHYFSbyBzEQMEouqd+D4="
+  "assets/classPrivateMethodInitSpec-Bsl4FZPm.js",
+  "sha256-VDc4gG+0avhVjkm3mAvWbQfY6pVecSvvqbMDCRCMIUY="
  ],
  [
   "assets/display-Jt18E6HR.woff2",
@@ -36,28 +36,28 @@ const FILES = [
   "sha256-CCcbQQhZkc+J22A4hvthqF2NRC0n6GxxYb1FlvgdCBQ="
  ],
  [
-  "assets/index-D0SWGIpP.js",
-  "sha256-tKeoyod+jSCTxBCJzt/+hFMcFNiYGX/u+yIbGZFEGow="
+  "assets/index-CanPB1Yx.css",
+  "sha256-mJ+PN4XQEkXPFqLrlM64fq8CiOLlYCbvmIVW7IiD2Kc="
  ],
  [
-  "assets/index-D3W1vEB7.css",
-  "sha256-4Kz12Xv9W8+vQpEh8KjcGvbkbqB1fNTsjLeoxb/tKIQ="
+  "assets/index-ClEhvOSD.js",
+  "sha256-a4iyb79IX369NPiOzOBM5jqhIStdbm+5iCwNc20fEEY="
  ],
  [
-  "assets/office-B8RnHsb9.js",
-  "sha256-+mLB9l4DbGk5zxcMPFumZHKxPxNddy46+JAxGHt4IFU="
+  "assets/office-X07R8PX9.js",
+  "sha256-pxKA88H/WORe6VQz+YN+Oix2zJ8E6irIJO4+CUL3P5g="
  ],
  [
   "assets/pcm.worklet-DheJUU36.js",
   "sha256-LTAWTUzeVhYhM8wx/iRRP7sxWCv3xI/i+w1wB7nk9H8="
  ],
  [
-  "assets/pdf.min-BYp8FAgT.js",
-  "sha256-ikRAnqjpFTiLMUesiE7bAIJErinGQ12HZgEmprkjsuA="
+  "assets/pdf.min-DfUOPr56.js",
+  "sha256-ljT7FFmh5ESdqTeAPuRZjj83bfEO7dyOrukseOlIc68="
  ],
  [
-  "assets/pdf.worker.min-BE93Hq3U.js",
-  "sha256-V6zJq+gmmCoJbSnGSvtugMQbGB7rVxSB8HzyBOcxvzI="
+  "assets/pdf.worker.min-DGnNMlcm.js",
+  "sha256-gOKuPtL+9HcQAgQuxrg5VHRIV+yI5nX7ov9iqMSIdGw="
  ],
  [
   "assets/waves-dark-DaXL62W8.webp",
@@ -97,7 +97,7 @@ const FILES = [
  ],
  [
   "index.html",
-  "sha256-iaUPcZcdtFcxRwiKPLD+GMfKaT4Ew2HF5umsl+B7+yw="
+  "sha256-FnR6o0kzR4LsTZqjDs/Hh7xRNzlqDtT26ZD425L23Bk="
  ],
  [
   "manifest.webmanifest",
