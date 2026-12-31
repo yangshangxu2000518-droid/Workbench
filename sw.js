@@ -1,6 +1,6 @@
 // Keeps the whole app on the device. Built by scripts/finish.mjs, which fills in the version and the file list.
 const PREFIX = 'pw-app:'
-const NAME = PREFIX + 'dbd424068c0c'
+const NAME = PREFIX + '62a3151fa340'
 const NEWS = 'pw-news'
 const FILES = [
  [
@@ -12,8 +12,8 @@ const FILES = [
   "sha256-VMe2wsuEeksBBJUcmgJ5KRWWd+pyvIPYOgqWYUH+sU0="
  ],
  [
-  "assets/classPrivateMethodInitSpec-CxGjIHhu.js",
-  "sha256-eQm70rpIG1oEG5yVrpX5tEgrcT9t1yguFdgD9TdsQeA="
+  "assets/classPrivateMethodInitSpec-vhShYzUx.js",
+  "sha256-PVIRByEArkInSqNlw3H+jagkHYFSbyBzEQMEouqd+D4="
  ],
  [
   "assets/display-Jt18E6HR.woff2",
@@ -36,28 +36,28 @@ const FILES = [
   "sha256-CCcbQQhZkc+J22A4hvthqF2NRC0n6GxxYb1FlvgdCBQ="
  ],
  [
+  "assets/index-D0SWGIpP.js",
+  "sha256-tKeoyod+jSCTxBCJzt/+hFMcFNiYGX/u+yIbGZFEGow="
+ ],
+ [
   "assets/index-D3W1vEB7.css",
   "sha256-4Kz12Xv9W8+vQpEh8KjcGvbkbqB1fNTsjLeoxb/tKIQ="
  ],
  [
-  "assets/index-DwddFLG-.js",
-  "sha256-74/JT7s2KmIfm8mYQtPl/lshwAPHSP1UXwaUitpxI2Q="
- ],
- [
-  "assets/office-Du9swJKa.js",
-  "sha256-w4eWCHqyNVLwZKSLE85vfKfvm8oX16RJTPNI71fKNdE="
+  "assets/office-B8RnHsb9.js",
+  "sha256-+mLB9l4DbGk5zxcMPFumZHKxPxNddy46+JAxGHt4IFU="
  ],
  [
   "assets/pcm.worklet-DheJUU36.js",
   "sha256-LTAWTUzeVhYhM8wx/iRRP7sxWCv3xI/i+w1wB7nk9H8="
  ],
  [
-  "assets/pdf.min-e01gHvgF.js",
-  "sha256-nzZddyMVYxn+YHuCQzRastpz1059B6cIDrCY5HfT0O4="
+  "assets/pdf.min-BYp8FAgT.js",
+  "sha256-ikRAnqjpFTiLMUesiE7bAIJErinGQ12HZgEmprkjsuA="
  ],
  [
-  "assets/pdf.worker.min-DIhwd3of.js",
-  "sha256-2UHIALIje6exvNHrh7pipkljOsT38VhPAk9kLPSIniw="
+  "assets/pdf.worker.min-BE93Hq3U.js",
+  "sha256-V6zJq+gmmCoJbSnGSvtugMQbGB7rVxSB8HzyBOcxvzI="
  ],
  [
   "assets/waves-dark-DaXL62W8.webp",
@@ -76,8 +76,8 @@ const FILES = [
   "sha256-ph4c0F1N53nCRqXh/6mk1U1iJUAzrYAYpY/LZsCFJow="
  ],
  [
-  "assets/worker-y--iUM3A.js",
-  "sha256-2Ye++thHf8DgaPBtrpml5nzDVPle9k0eG7tmtNdobOk="
+  "assets/worker-qfWPQ40d.js",
+  "sha256-aLrZenxcLDZCxoV79WwMDt3QtTPTga9kNiaFk7aMSwk="
  ],
  [
   "icons/apple-touch-icon.png",
@@ -97,7 +97,7 @@ const FILES = [
  ],
  [
   "index.html",
-  "sha256-NkQnZDsY5QlHrhB46Qqdqap3use1GSpbxnw4DkxFX74="
+  "sha256-iaUPcZcdtFcxRwiKPLD+GMfKaT4Ew2HF5umsl+B7+yw="
  ],
  [
   "manifest.webmanifest",
