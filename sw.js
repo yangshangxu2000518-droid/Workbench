@@ -1,6 +1,6 @@
 // Keeps the whole app on the device. Built by scripts/finish.mjs, which fills in the version and the file list.
 const PREFIX = 'pw-app:'
-const NAME = PREFIX + 'a41fcdff0b6d'
+const NAME = PREFIX + 'f04a30b3c41b'
 const NEWS = 'pw-news'
 const FILES = [
  [
@@ -12,8 +12,8 @@ const FILES = [
   "sha256-VMe2wsuEeksBBJUcmgJ5KRWWd+pyvIPYOgqWYUH+sU0="
  ],
  [
-  "assets/classPrivateMethodInitSpec-_nTGwpJH.js",
-  "sha256-HDYnpYfbILu4IlTsd/aE8FtYHlUzkVtAqFqTjSBsrf4="
+  "assets/classPrivateMethodInitSpec-BStlwUns.js",
+  "sha256-iw0sm7GyNKPtJ6dil86LGL69mvQGSgW8SLc9dFHHhkY="
  ],
  [
   "assets/display-Jt18E6HR.woff2",
@@ -40,20 +40,20 @@ const FILES = [
   "sha256-12443GXPntCWQ8ASB2UhIMAXC+XelQTRvESTztHnnQA="
  ],
  [
-  "assets/index-vCXeqkgw.js",
-  "sha256-rW0Y1PRoPB9BHi42hc3qJ/KYN3jpwZO161MRqnO3pnw="
+  "assets/index-DJacLpcg.js",
+  "sha256-ErcJG9XWLgCzdRs9lE471RHBFo8GLmHBU47vaCTugo8="
  ],
  [
-  "assets/office-DrbdSbIl.js",
-  "sha256-bKPgQwPe7cuPuPi/iLuzT4ij/Y9dkuOwO93rzR2ejHI="
+  "assets/office-BCupfJRy.js",
+  "sha256-ZxUW3jN5iucZz1yVBtj/n6VRw0447FmJQhhdQCsOSrk="
  ],
  [
-  "assets/pdf.min-CZJ2aCDf.js",
-  "sha256-9Ye1fNYtOov/PL/FV1JXJV2vcVlU600B91pAGFsf4o4="
+  "assets/pdf.min-NpH5e1Hm.js",
+  "sha256-s/myHNs3gaPhiTRHSENd+tI1OhmHgjExTwF3Lju86Jw="
  ],
  [
-  "assets/pdf.worker.min-CxPovMLw.js",
-  "sha256-Bihu83zAP1RwzkFRy8gEIMxceH5ECKbQ2uY5rty2rmM="
+  "assets/pdf.worker.min-JX5Fe0dp.js",
+  "sha256-Kzu/sOEV+2fbT5jwcwv/5/lox9PaGaOaxYzk1L5GdNM="
  ],
  [
   "assets/waves-dark-DaXL62W8.webp",
@@ -89,7 +89,7 @@ const FILES = [
  ],
  [
   "index.html",
-  "sha256-UNOv8ioB2ejOrezLXlkCMSR2xO5SGfxJokVnynOws2k="
+  "sha256-eQK4wuyW3ZNWFR/T2wmSdVuD2MKCAqmuXI7hGFhfjcQ="
  ],
  [
   "manifest.webmanifest",
