@@ -2,6 +2,8 @@
 
 The outline of the land in the "Fibre around the globe" background comes from Natural Earth (naturalearthdata.com), which is in the public domain.
 
+The pictures in `scenes/` are frames of the app's own backgrounds, drawn with the code in `src/scenes`. They stand in where a browser has no 3D graphics.
+
 ----------------------------------------------------------------------
 
 @fast-csv/format 4.3.5 (MIT)
