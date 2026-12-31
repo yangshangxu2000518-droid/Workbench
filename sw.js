@@ -1,35 +1,75 @@
 // Keeps the whole app on the device. Built by scripts/finish.mjs, which fills in the version and the file list.
 const PREFIX = 'pw-app:'
-const NAME = PREFIX + 'ff01479001d2'
+const NAME = PREFIX + 'c2bcfd16cea5'
 const NEWS = 'pw-news'
 const FILES = [
  [
-  "assets/classPrivateMethodInitSpec-B4f0S8Aw.js",
-  "sha256-IjwLQZyBe5KoSiOS9KR0WcZUB+0UPiQU9RRqZ2Jo1oM="
+  "assets/aurora-dark-DvA8vDX1.webp",
+  "sha256-1Ln8KSovtvymqZbCF9O+6cjNyW9JM92Qo4YP0Wyq/TQ="
+ ],
+ [
+  "assets/aurora-light-DFVY_lyf.webp",
+  "sha256-VMe2wsuEeksBBJUcmgJ5KRWWd+pyvIPYOgqWYUH+sU0="
+ ],
+ [
+  "assets/classPrivateMethodInitSpec-RYFn-iMV.js",
+  "sha256-O5GqpqU3ZV1v7Ted02aLLJ4v28kgM070/Z3t0/A5F9o="
  ],
  [
   "assets/display-Jt18E6HR.woff2",
   "sha256-x/c2vKoLU+0KOkmi8ghd/R+8XIXIRvaDM+b+/sAwPQk="
  ],
  [
-  "assets/index-BpICcxjt.js",
-  "sha256-H0k5kvV+nfpoC/DEKBX3U7nc21EjmO0F4REKxJwx/WM="
+  "assets/dunes-dark-ugjw8kis.webp",
+  "sha256-3hQmjLm3VRZxBAw+eCQgOEA2la6jTiOAz83jAofDYXA="
  ],
  [
-  "assets/index-CRlVg-UW.css",
-  "sha256-k6ux8NNYzPWF15/L1yVj/qMm9q3zkiikXP/I0kUwgoY="
+  "assets/dunes-light-q01KYuRi.webp",
+  "sha256-3s2BxRTxS8afzI+rtR4is9cF3pnrAutTqOfkw41Xdvw="
  ],
  [
-  "assets/office-CvtVtd5q.js",
-  "sha256-pBsNyxYVSFpMQnC8lxT4HG3duovF9F8hKv+lh6F5M1s="
+  "assets/globe-dark-C9xdTr3c.webp",
+  "sha256-5lHDC8zBlaFIomR6mkGzBHnvInjOjUbeydEEbGLVsb0="
  ],
  [
-  "assets/pdf.min-BEtQ8ZYZ.js",
-  "sha256-VpkdB096zvgcuBFgh3rSISyWWutqopSklT0O1Xuh++A="
+  "assets/globe-light-CTZqFYPI.webp",
+  "sha256-CCcbQQhZkc+J22A4hvthqF2NRC0n6GxxYb1FlvgdCBQ="
  ],
  [
-  "assets/pdf.worker.min-CW04yjm2.js",
-  "sha256-BUdMIJXNfqxB0/sy5F5acXbKvRJcgU+uXCVbIQH5K6c="
+  "assets/index-BQPZOzZf.css",
+  "sha256-12443GXPntCWQ8ASB2UhIMAXC+XelQTRvESTztHnnQA="
+ ],
+ [
+  "assets/index-DljmnY7y.js",
+  "sha256-jQ7Givaqd4Fs4mFU8bXHn4D7M1rDLUKgM3xs/pRG6HE="
+ ],
+ [
+  "assets/office-hMoRHNBU.js",
+  "sha256-lQvGfcAymzSICM/TxxbpLcHo39a5JliQSB5lMLANaa8="
+ ],
+ [
+  "assets/pdf.min-BTz8ZIOE.js",
+  "sha256-bK2xSgoQbCqO2P/OZ0rUdFL4kLtYzAXGi2MyZpApFfk="
+ ],
+ [
+  "assets/pdf.worker.min-CCFINpmn.js",
+  "sha256-3eTOLd7Xl0ibfsYXY4O/NYSmin8jrS6kp07gsnuP8T8="
+ ],
+ [
+  "assets/waves-dark-DaXL62W8.webp",
+  "sha256-NLmdhPU5O4i2BUyIwcXCN4DHlMnbyQ9z6RB6M78DwPo="
+ ],
+ [
+  "assets/waves-light-CB3p330A.webp",
+  "sha256-w+if9m30Pd3jC2HOU93qrAF1BCGgEKbWhTnJ7ClPnW0="
+ ],
+ [
+  "assets/whale-dark-DNvXYif5.webp",
+  "sha256-/Exct9zq6Lrdeatv3hXw17bFTa+TxFOy9cwmQvE1mXI="
+ ],
+ [
+  "assets/whale-light-JleQokg6.webp",
+  "sha256-ph4c0F1N53nCRqXh/6mk1U1iJUAzrYAYpY/LZsCFJow="
  ],
  [
   "icons/apple-touch-icon.png",
@@ -49,7 +89,7 @@ const FILES = [
  ],
  [
   "index.html",
-  "sha256-DEunvRDSmxS51gGcTbghkMndTGp+WMHfnigrKvc6EKk="
+  "sha256-i/UYHuOz0sY5yViGxJbkspkgp65bxW/halJvP9wEcR8="
  ],
  [
   "manifest.webmanifest",
